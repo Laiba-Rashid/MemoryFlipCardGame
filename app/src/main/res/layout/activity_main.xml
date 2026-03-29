@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- MAIN CONTENT -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/statusText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Find all pairs!"
+            android:textSize="22sp"
+            android:layout_marginBottom="16dp"/>
+
+        <GridLayout
+            android:id="@+id/gridLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="4"
+            android:rowCount="4"/>
+
+        <Button
+            android:id="@+id/resetBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Restart"
+            android:layout_marginTop="16dp"/>
+    </LinearLayout>
+
+    <!-- WIN OVERLAY -->
+    <TextView
+        android:id="@+id/winText"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:text="🎉 YOU WIN!"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:background="#80000000"
+        android:textColor="#FFFFFF"
+        android:visibility="gone"/>
+
+</FrameLayout>
